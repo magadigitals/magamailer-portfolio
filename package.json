@@ -1,0 +1,8 @@
+{
+  "name": "magamailer-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "vitest run"},
+  "devDependencies": {"vitest": "5.0.5"}
+}
